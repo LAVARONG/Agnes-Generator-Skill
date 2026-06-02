@@ -1,0 +1,28 @@
+# 敏感配置：包含真实 API Key，切勿提交
+.env
+
+# 生成输出
+output/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.webm
+# 保留示例/参考目录里的图（如有）
+!references/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
